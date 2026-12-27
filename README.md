@@ -21,9 +21,8 @@ Solves 9x9 sudoku puzzles using recursive backtracking, with NumPy and Matplotli
 
 Turn-based console race for 2 to 6 vehicles, with random moves, boosts, skipped turns and a full position history. Uses NumPy.
 
-Was a team project too but ended up coding it by myself.
-
+Assigned as a team project. I wrote all the code.
 ```bash
 python3 -m pip install numpy
-python3 Python/carrera_vehiculos.py
+python3 Python/SimuladorDeCarrera.py
 ```
