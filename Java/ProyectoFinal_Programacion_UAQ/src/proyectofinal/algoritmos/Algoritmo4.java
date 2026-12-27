@@ -1,3 +1,4 @@
+// copyright: Derick Santiago Santana Basilio
 package proyectofinal.algoritmos;
 
 import java.util.Scanner;
