@@ -16,3 +16,12 @@ Console menu with 7 algorithms. Team project, UAQ.
 Solves 9x9 sudoku puzzles using recursive backtracking, with NumPy and Matplotlib. Not coursework, I built it for fun during the same semester.
 
 [View the repo](https://github.com/dericksantanaa/sudoku_solver)
+
+## Vehicle Race (Python)
+
+Turn-based console race for 2 to 6 vehicles, with random moves, boosts, skipped turns and a full position history. Uses NumPy.
+
+```bash
+python3 -m pip install numpy
+python3 Python/carrera_vehiculos.py
+```
