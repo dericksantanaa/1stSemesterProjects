@@ -1,11 +1,8 @@
-// my teammates vibecoded the hell out of this LOL
-
-
-
 /*
  * Principal.java
  * Versión 1.0
  * Fecha: 21/11/2026
+ * Copyright (c) 2026 Manuel Emilio Rodriguez Pelaez.
  * Todos los derechos reservados. Uso académico.
  */
 package proyectofinal;
